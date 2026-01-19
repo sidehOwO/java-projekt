@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <TableView prefHeight="399.0" prefWidth="600.0">
+        <columns>
+          <TableColumn fx:id="userColTab" prefWidth="89.60003662109375" text="User" />
+          <TableColumn fx:id="EventColTab" prefWidth="93.5999755859375" text="Event" />
+            <TableColumn fx:id="dateColTab" prefWidth="95.20001220703125" text="Date" />
+            <TableColumn fx:id="timeColTab" prefWidth="107.199951171875" text="Time" />
+            <TableColumn fx:id="addrColTab" prefWidth="216.00006103515625" text="Address" />
+        </columns>
+      </TableView>
+   </children>
+</VBox>
